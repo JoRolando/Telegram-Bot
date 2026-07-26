@@ -1,0 +1,27 @@
+# Secrets
+config.py
+.env
+
+# Database and user data
+complaints.db
+complaints.csv
+admins.csv
+
+# User-uploaded photos
+photos/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Generated exports
+complaints_export.csv
+
+# IDE files
+.vscode/
+.idea/
